@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Robo Sport | Robofest 2K25</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Particle Canvas Background -->
+  <canvas id="particle-canvas"></canvas>
+  
+  <!-- Mobile Menu Button -->
+  <button class="menu-toggle">☰</button>
+  
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="deathrace.html">Death Race</a>
+    <a href="roboleague.html" class="active">Robo League</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <section class="event-section">
+    <h1>Robo League</h1>
+    
+   
+    <img src="roboleague.png" alt="Robo Sport Poster" class="event-img">
+
+    <!-- Registration button -->
+    <div>
+      <a href="https://forms.gle/PorQ7zNFfbYc4Qay9" class="btn-main" target="_blank">
+         Click Here for Registration
+      </a>
+    </div>
+
+    <!-- Event Description -->
+    <div class="rules-box">
+      <h3>About Robo League</h3>
+      <p>Experience the thrill of robotic competition in our Robo Sport event! Design and build robots that can outmaneuver opponents in exciting challenges that test speed, strategy, and technical skill.</p>
+    </div>
+
+    <!-- Rules -->
+    <div class="rules-box">
+      <h3>Rules & Regulations</h3>
+      <p>Please read all rules carefully before participating.</p>
+      <a href="RoboLeague_Rule_book.pdf" target="_blank"> View Rules </a>
+    </div>
+
+
+    <!-- Coordinators -->
+    <div class="coordinators">
+      <div>
+        <h3>Event Heads</h3>
+        <p><b>Arya Kavani- 99098 12119</b></p>
+        <p><b>Raiwat Purohit- 76230 09088</b></p>
+      </div>
+      <div>
+        <h3>Student Coordinators</h3>
+       <p><b>Prashit Patel</b></p>
+        <p><b>Ayush Jariwala</b></p>
+      </div>
+      
+    </div>
+     <!-- Countdown Timer -->
+    <div class="countdown-container">
+      <h3>Event Starts In:</h3>
+      <div class="countdown">
+        <div>
+          <span id="days">00</span>
+          <p>Days</p> 
+        </div>
+        <div>
+          <span id="hours">00</span>
+          <p>Hours</p>
+        </div>
+        <div>
+          <span id="minutes">00</span>
+          <p>Minutes</p>
+        </div>
+        <div>
+          <span id="seconds">00</span>
+          <p>Seconds</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Notification Element -->
+  <div class="notification"></div>
+
+  <footer>
+    <p>&copy; 2025 Robofest 2K25 | SCET</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
